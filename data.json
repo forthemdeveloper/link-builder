@@ -1,28 +1,28 @@
 {
-  "updated": "2026-11-30T13:27:12Z",
+  "updated": "2026-12-03T13:27:14Z",
   "window_days": 90,
   "articles": [
     {
       "campaign": "issue03",
       "who": "motti",
       "dest": "https://zinemedia.forthem.com/",
-      "clicks": 2481,
-      "signups_first": 3,
-      "signups_last": 5
+      "clicks": 2603,
+      "signups_first": 5,
+      "signups_last": 7
     },
     {
       "campaign": "as-house-ads",
       "who": "em",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 2135,
-      "signups_first": 2,
-      "signups_last": 1
+      "clicks": 2010,
+      "signups_first": 1,
+      "signups_last": 0
     },
     {
       "campaign": "mag-subscription-asmenu",
       "who": "em",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 1055,
+      "clicks": 1047,
       "signups_first": 25,
       "signups_last": 34
     },
@@ -30,23 +30,23 @@
       "campaign": "homepage",
       "who": "em",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 511,
-      "signups_first": 19,
-      "signups_last": 20
+      "clicks": 585,
+      "signups_first": 23,
+      "signups_last": 24
     },
     {
       "campaign": "widget",
       "who": "riese",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 343,
-      "signups_first": 21,
-      "signups_last": 19
+      "clicks": 336,
+      "signups_first": 20,
+      "signups_last": 20
     },
     {
       "campaign": "quiz",
       "who": "riese",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 91,
+      "clicks": 92,
       "signups_first": 1,
       "signups_last": 1
     },
@@ -54,7 +54,7 @@
       "campaign": "welcome-to-the-sports-issue",
       "who": "riese",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 42,
+      "clicks": 43,
       "signups_first": 4,
       "signups_last": 3
     },
@@ -62,23 +62,23 @@
       "campaign": "issue03",
       "who": "emily",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 37,
+      "clicks": 38,
       "signups_first": 0,
       "signups_last": 0
     },
     {
       "campaign": "autostraddle-print-magazine-issue-02-food",
       "who": "riese",
-      "dest": "https://forthem.com/web-pixels@0dfa916bwdc8841d5pf9ea94c2m0a5bcf0f/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1",
-      "clicks": 22,
+      "dest": "https://forthem.com/web-pixels@0a3c9e70wd8b01bb2p898e1257m7e92acc4/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1",
+      "clicks": 21,
       "signups_first": 1,
-      "signups_last": 2
+      "signups_last": 1
     },
     {
       "campaign": null,
       "who": "riese",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 15,
+      "clicks": 14,
       "signups_first": 0,
       "signups_last": 0
     },
@@ -94,9 +94,25 @@
       "campaign": "the-girl-who-became-king-melissa-king-excerpt",
       "who": "kayla",
       "dest": "https://forthem.com/web-pixels@0d319e54w931ec220p4bfd7e84m89966517/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1/products/autostraddle-print-issue-02",
-      "clicks": 10,
+      "clicks": 11,
       "signups_first": 0,
       "signups_last": 1
+    },
+    {
+      "campaign": "books-to-buy-for-gay-jocks-and-sports-fans",
+      "who": "kayla",
+      "dest": "https://forthem.com/web-pixels@59be8e47w556dc13fpc8f027a5m478ef996/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1/products/autostraddle-print-issue-02",
+      "clicks": 8,
+      "signups_first": 0,
+      "signups_last": 1
+    },
+    {
+      "campaign": "baseball-interview",
+      "who": "riese",
+      "dest": "https://zinemedia.forthem.com/issue-03/",
+      "clicks": 8,
+      "signups_first": 0,
+      "signups_last": 0
     },
     {
       "campaign": "issue03-launch",
@@ -105,22 +121,6 @@
       "clicks": 7,
       "signups_first": 1,
       "signups_last": 1
-    },
-    {
-      "campaign": "books-to-buy-for-gay-jocks-and-sports-fans",
-      "who": "kayla",
-      "dest": "https://forthem.com/web-pixels@59be8e47w556dc13fpc8f027a5m478ef996/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1/products/autostraddle-print-issue-02",
-      "clicks": 7,
-      "signups_first": 0,
-      "signups_last": 1
-    },
-    {
-      "campaign": "history-of-lesbian-softball",
-      "who": "kayla",
-      "dest": "https://forthem.com/web-pixels@027c20d5w154ab788p53b8a3a3maf518783/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1/products/autostraddle-print-issue-03",
-      "clicks": 5,
-      "signups_first": 0,
-      "signups_last": 0
     },
     {
       "campaign": "queer-owned-cafes-are-the-third-spaces-we-need",
@@ -187,17 +187,9 @@
       "signups_last": 0
     },
     {
-      "campaign": "baseball-interview",
-      "who": "riese",
-      "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 2,
-      "signups_first": 0,
-      "signups_last": 0
-    },
-    {
-      "campaign": "egg-freezing",
-      "who": "kylo",
-      "dest": "https://forthem.com/web-pixels@0dfa916bwdc8841d5pf9ea94c2m0a5bcf0f/custom/web-pixel-260866214@3/sandbox/modern/checkouts/cn/hWNGNWa2rjWhyUHIIX3c3nbc/en-us/information",
+      "campaign": "history-of-lesbian-softball",
+      "who": "kayla",
+      "dest": "https://forthem.com/web-pixels@5982071ew7ea472e3p69b68784m2150dfea/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1/products/autostraddle-print-issue-03",
       "clicks": 2,
       "signups_first": 0,
       "signups_last": 0
@@ -211,6 +203,14 @@
       "signups_last": 0
     },
     {
+      "campaign": "melissa-article",
+      "who": "riese",
+      "dest": "https://forthem.com/web-pixels@15451528w2c618d7fpfa16f52dm59493539/custom/web-pixel-260866214@3/sandbox/modern/checkouts/cn/hWNJnBgwZijwLlIxni9v5QeZ/en-gb/information",
+      "clicks": 2,
+      "signups_first": 0,
+      "signups_last": 0
+    },
+    {
       "campaign": "photoessay-nigerias-first-pride-playoffs",
       "who": "kayla",
       "dest": "https://zine-subscription.forthem.com/",
@@ -219,9 +219,9 @@
       "signups_last": 0
     },
     {
-      "campaign": "appetite-paramita-review",
-      "who": "kayla",
-      "dest": "https://forthem.com/web-pixels@f702c9c6w093aa812p63aa4707m52ee6b05/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1/products/autostraddle-print-issue-02",
+      "campaign": "egg-freezing",
+      "who": "kylo",
+      "dest": "https://zinemedia.forthem.com/from-kylo/",
       "clicks": 1,
       "signups_first": 0,
       "signups_last": 0
