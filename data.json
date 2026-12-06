@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-03T13:27:14Z",
+  "updated": "2026-12-06T13:27:12Z",
   "window_days": 90,
   "articles": [
     {
       "campaign": "issue03",
       "who": "motti",
       "dest": "https://zinemedia.forthem.com/",
-      "clicks": 2603,
+      "clicks": 2731,
       "signups_first": 5,
       "signups_last": 7
     },
@@ -14,7 +14,7 @@
       "campaign": "as-house-ads",
       "who": "em",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 2010,
+      "clicks": 1879,
       "signups_first": 1,
       "signups_last": 0
     },
@@ -22,7 +22,7 @@
       "campaign": "mag-subscription-asmenu",
       "who": "em",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 1047,
+      "clicks": 1038,
       "signups_first": 25,
       "signups_last": 34
     },
@@ -30,57 +30,49 @@
       "campaign": "homepage",
       "who": "em",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 585,
-      "signups_first": 23,
-      "signups_last": 24
+      "clicks": 623,
+      "signups_first": 27,
+      "signups_last": 27
     },
     {
       "campaign": "widget",
       "who": "riese",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 336,
-      "signups_first": 20,
-      "signups_last": 20
+      "clicks": 334,
+      "signups_first": 19,
+      "signups_last": 19
     },
     {
       "campaign": "quiz",
       "who": "riese",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 92,
+      "clicks": 94,
       "signups_first": 1,
       "signups_last": 1
-    },
-    {
-      "campaign": "welcome-to-the-sports-issue",
-      "who": "riese",
-      "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 43,
-      "signups_first": 4,
-      "signups_last": 3
     },
     {
       "campaign": "issue03",
       "who": "emily",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 38,
+      "clicks": 43,
       "signups_first": 0,
       "signups_last": 0
+    },
+    {
+      "campaign": "welcome-to-the-sports-issue",
+      "who": "riese",
+      "dest": "https://zinemedia.forthem.com/issue-03/",
+      "clicks": 41,
+      "signups_first": 4,
+      "signups_last": 3
     },
     {
       "campaign": "autostraddle-print-magazine-issue-02-food",
       "who": "riese",
       "dest": "https://forthem.com/web-pixels@0a3c9e70wd8b01bb2p898e1257m7e92acc4/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1",
-      "clicks": 21,
+      "clicks": 23,
       "signups_first": 1,
       "signups_last": 1
-    },
-    {
-      "campaign": null,
-      "who": "riese",
-      "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 14,
-      "signups_first": 0,
-      "signups_last": 0
     },
     {
       "campaign": "ai-does-not-have-better-ideas-than-you",
@@ -88,6 +80,14 @@
       "dest": "https://forthem.com/web-pixels@997a76bdw6b2572e2pb4e93427m632f4b2a/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1/products/autostraddle-print-issue-02",
       "clicks": 12,
       "signups_first": 1,
+      "signups_last": 0
+    },
+    {
+      "campaign": null,
+      "who": "riese",
+      "dest": "https://zinemedia.forthem.com/issue-03/",
+      "clicks": 12,
+      "signups_first": 0,
       "signups_last": 0
     },
     {
@@ -99,20 +99,20 @@
       "signups_last": 1
     },
     {
+      "campaign": "baseball-interview",
+      "who": "riese",
+      "dest": "https://zinemedia.forthem.com/issue-03/",
+      "clicks": 9,
+      "signups_first": 0,
+      "signups_last": 0
+    },
+    {
       "campaign": "books-to-buy-for-gay-jocks-and-sports-fans",
       "who": "kayla",
       "dest": "https://forthem.com/web-pixels@59be8e47w556dc13fpc8f027a5m478ef996/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1/products/autostraddle-print-issue-02",
       "clicks": 8,
       "signups_first": 0,
       "signups_last": 1
-    },
-    {
-      "campaign": "baseball-interview",
-      "who": "riese",
-      "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 8,
-      "signups_first": 0,
-      "signups_last": 0
     },
     {
       "campaign": "issue03-launch",
@@ -126,14 +126,6 @@
       "campaign": "queer-owned-cafes-are-the-third-spaces-we-need",
       "who": "kayla",
       "dest": "https://forthem.com/web-pixels@610a19cewf693d529pf324840bm6169d9b4/custom/web-pixel-260866214@3/sandbox/modern/checkouts/cn/hWNIbJQubACv4vKtHZTNUqbY/en-us/information",
-      "clicks": 4,
-      "signups_first": 0,
-      "signups_last": 0
-    },
-    {
-      "campaign": "queerleader",
-      "who": "kayla",
-      "dest": "https://forthem.com/web-pixels@80079e4cw22952a98p55856082md4f1b6b4/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1/products/autostraddle-print-issue-03",
       "clicks": 4,
       "signups_first": 0,
       "signups_last": 0
@@ -214,6 +206,14 @@
       "campaign": "photoessay-nigerias-first-pride-playoffs",
       "who": "kayla",
       "dest": "https://zine-subscription.forthem.com/",
+      "clicks": 2,
+      "signups_first": 0,
+      "signups_last": 0
+    },
+    {
+      "campaign": "queerleader",
+      "who": "kayla",
+      "dest": "https://forthem.com/web-pixels@449ac4ccw8cfe1344p8a6aeedamfa32ca01/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1/products/autostraddle-print-issue-03",
       "clicks": 2,
       "signups_first": 0,
       "signups_last": 0
