@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-08T13:27:12Z",
+  "updated": "2026-12-09T13:27:11Z",
   "window_days": 90,
   "articles": [
     {
       "campaign": "issue03",
       "who": "motti",
       "dest": "https://zinemedia.forthem.com/",
-      "clicks": 2814,
+      "clicks": 2855,
       "signups_first": 5,
       "signups_last": 7
     },
@@ -14,7 +14,7 @@
       "campaign": "as-house-ads",
       "who": "em",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 1802,
+      "clicks": 1756,
       "signups_first": 1,
       "signups_last": 0
     },
@@ -22,24 +22,24 @@
       "campaign": "mag-subscription-asmenu",
       "who": "em",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 1024,
-      "signups_first": 26,
+      "clicks": 1043,
+      "signups_first": 25,
       "signups_last": 35
     },
     {
       "campaign": "homepage",
       "who": "em",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 646,
-      "signups_first": 29,
-      "signups_last": 30
+      "clicks": 673,
+      "signups_first": 30,
+      "signups_last": 31
     },
     {
       "campaign": "widget",
       "who": "riese",
       "dest": "https://zinemedia.forthem.com/issue-03/",
       "clicks": 336,
-      "signups_first": 20,
+      "signups_first": 19,
       "signups_last": 21
     },
     {
@@ -51,10 +51,18 @@
       "signups_last": 1
     },
     {
+      "campaign": "launch-post",
+      "who": "riese",
+      "dest": "https://magazine.forthem.com/issue-04/",
+      "clicks": 62,
+      "signups_first": 5,
+      "signups_last": 5
+    },
+    {
       "campaign": "issue03",
       "who": "emily",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 44,
+      "clicks": 46,
       "signups_first": 0,
       "signups_last": 0
     },
@@ -62,7 +70,7 @@
       "campaign": "welcome-to-the-sports-issue",
       "who": "riese",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 43,
+      "clicks": 44,
       "signups_first": 4,
       "signups_last": 3
     },
@@ -94,7 +102,7 @@
       "campaign": null,
       "who": "riese",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 11,
+      "clicks": 10,
       "signups_first": 0,
       "signups_last": 0
     },
@@ -119,6 +127,14 @@
       "who": "riese",
       "dest": "https://forthem.com/web-pixels@fcc46ef0w9d3a45bbp8938e2eamdcca70d4/custom/web-pixel-260866214@3/sandbox/modern/checkouts/cn/hWNIOVRFFPyDO2YdCXIgt2fa/en-br/information",
       "clicks": 7,
+      "signups_first": 0,
+      "signups_last": 0
+    },
+    {
+      "campaign": "melissa-article",
+      "who": "riese",
+      "dest": "https://forthem.com/web-pixels@15451528w2c618d7fpfa16f52dm59493539/custom/web-pixel-260866214@3/sandbox/modern/checkouts/cn/hWNJnBgwZijwLlIxni9v5QeZ/en-gb/information",
+      "clicks": 4,
       "signups_first": 0,
       "signups_last": 0
     },
@@ -190,14 +206,6 @@
       "campaign": "megan-stalter-at-the-emmys",
       "who": "kayla",
       "dest": "https://forthem.com/web-pixels@0a3c9e70wd8b01bb2p898e1257m7e92acc4/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1/products/autostraddle-print-issue-02",
-      "clicks": 2,
-      "signups_first": 0,
-      "signups_last": 0
-    },
-    {
-      "campaign": "melissa-article",
-      "who": "riese",
-      "dest": "https://forthem.com/web-pixels@15451528w2c618d7fpfa16f52dm59493539/custom/web-pixel-260866214@3/sandbox/modern/checkouts/cn/hWNJnBgwZijwLlIxni9v5QeZ/en-gb/information",
       "clicks": 2,
       "signups_first": 0,
       "signups_last": 0
