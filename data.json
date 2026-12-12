@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-11T13:27:23Z",
+  "updated": "2026-12-12T13:27:18Z",
   "window_days": 90,
   "articles": [
     {
       "campaign": "issue03",
       "who": "motti",
       "dest": "https://zinemedia.forthem.com/",
-      "clicks": 2922,
+      "clicks": 2975,
       "signups_first": 5,
       "signups_last": 7
     },
@@ -14,7 +14,7 @@
       "campaign": "as-house-ads",
       "who": "em",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 1664,
+      "clicks": 1615,
       "signups_first": 1,
       "signups_last": 0
     },
@@ -22,23 +22,23 @@
       "campaign": "mag-subscription-asmenu",
       "who": "em",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 1040,
-      "signups_first": 24,
-      "signups_last": 34
+      "clicks": 1037,
+      "signups_first": 25,
+      "signups_last": 35
     },
     {
       "campaign": "homepage",
       "who": "em",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 721,
-      "signups_first": 34,
-      "signups_last": 35
+      "clicks": 733,
+      "signups_first": 36,
+      "signups_last": 36
     },
     {
       "campaign": "widget",
       "who": "riese",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 339,
+      "clicks": 345,
       "signups_first": 19,
       "signups_last": 20
     },
@@ -46,9 +46,9 @@
       "campaign": "launch-post",
       "who": "riese",
       "dest": "https://magazine.forthem.com/issue-04/",
-      "clicks": 139,
-      "signups_first": 14,
-      "signups_last": 14
+      "clicks": 165,
+      "signups_first": 17,
+      "signups_last": 18
     },
     {
       "campaign": "quiz",
@@ -62,7 +62,7 @@
       "campaign": "welcome-to-the-sports-issue",
       "who": "riese",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 58,
+      "clicks": 60,
       "signups_first": 4,
       "signups_last": 3
     },
@@ -78,7 +78,7 @@
       "campaign": "autostraddle-print-magazine-issue-02-food",
       "who": "riese",
       "dest": "https://forthem.com/web-pixels@0a3c9e70wd8b01bb2p898e1257m7e92acc4/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1",
-      "clicks": 26,
+      "clicks": 28,
       "signups_first": 1,
       "signups_last": 1
     },
@@ -99,14 +99,6 @@
       "signups_last": 1
     },
     {
-      "campaign": null,
-      "who": "riese",
-      "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 9,
-      "signups_first": 0,
-      "signups_last": 0
-    },
-    {
       "campaign": "baseball-interview",
       "who": "riese",
       "dest": "https://zinemedia.forthem.com/issue-03/",
@@ -121,6 +113,14 @@
       "clicks": 8,
       "signups_first": 0,
       "signups_last": 1
+    },
+    {
+      "campaign": null,
+      "who": "riese",
+      "dest": "https://zinemedia.forthem.com/issue-03/",
+      "clicks": 8,
+      "signups_first": 0,
+      "signups_last": 0
     },
     {
       "campaign": "issue03-launch",
