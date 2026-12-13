@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-12T13:27:18Z",
+  "updated": "2026-12-13T13:27:21Z",
   "window_days": 90,
   "articles": [
     {
       "campaign": "issue03",
       "who": "motti",
       "dest": "https://zinemedia.forthem.com/",
-      "clicks": 2975,
+      "clicks": 3020,
       "signups_first": 5,
       "signups_last": 7
     },
@@ -14,7 +14,7 @@
       "campaign": "as-house-ads",
       "who": "em",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 1615,
+      "clicks": 1570,
       "signups_first": 1,
       "signups_last": 0
     },
@@ -22,7 +22,7 @@
       "campaign": "mag-subscription-asmenu",
       "who": "em",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 1037,
+      "clicks": 1046,
       "signups_first": 25,
       "signups_last": 35
     },
@@ -30,15 +30,15 @@
       "campaign": "homepage",
       "who": "em",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 733,
-      "signups_first": 36,
-      "signups_last": 36
+      "clicks": 750,
+      "signups_first": 38,
+      "signups_last": 38
     },
     {
       "campaign": "widget",
       "who": "riese",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 345,
+      "clicks": 343,
       "signups_first": 19,
       "signups_last": 20
     },
@@ -46,7 +46,7 @@
       "campaign": "launch-post",
       "who": "riese",
       "dest": "https://magazine.forthem.com/issue-04/",
-      "clicks": 165,
+      "clicks": 191,
       "signups_first": 17,
       "signups_last": 18
     },
@@ -54,7 +54,7 @@
       "campaign": "quiz",
       "who": "riese",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 94,
+      "clicks": 95,
       "signups_first": 1,
       "signups_last": 1
     },
@@ -62,7 +62,7 @@
       "campaign": "welcome-to-the-sports-issue",
       "who": "riese",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 60,
+      "clicks": 61,
       "signups_first": 4,
       "signups_last": 3
     },
@@ -118,7 +118,7 @@
       "campaign": null,
       "who": "riese",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 8,
+      "clicks": 7,
       "signups_first": 0,
       "signups_last": 0
     },
