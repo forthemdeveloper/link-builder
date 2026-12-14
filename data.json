@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-13T13:27:21Z",
+  "updated": "2026-12-14T13:27:21Z",
   "window_days": 90,
   "articles": [
     {
       "campaign": "issue03",
       "who": "motti",
       "dest": "https://zinemedia.forthem.com/",
-      "clicks": 3020,
+      "clicks": 3067,
       "signups_first": 5,
       "signups_last": 7
     },
@@ -14,7 +14,7 @@
       "campaign": "as-house-ads",
       "who": "em",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 1570,
+      "clicks": 1539,
       "signups_first": 1,
       "signups_last": 0
     },
@@ -22,7 +22,7 @@
       "campaign": "mag-subscription-asmenu",
       "who": "em",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 1046,
+      "clicks": 1051,
       "signups_first": 25,
       "signups_last": 35
     },
@@ -30,15 +30,15 @@
       "campaign": "homepage",
       "who": "em",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 750,
-      "signups_first": 38,
-      "signups_last": 38
+      "clicks": 764,
+      "signups_first": 39,
+      "signups_last": 40
     },
     {
       "campaign": "widget",
       "who": "riese",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 343,
+      "clicks": 347,
       "signups_first": 19,
       "signups_last": 20
     },
@@ -46,7 +46,7 @@
       "campaign": "launch-post",
       "who": "riese",
       "dest": "https://magazine.forthem.com/issue-04/",
-      "clicks": 191,
+      "clicks": 197,
       "signups_first": 17,
       "signups_last": 18
     },
@@ -62,9 +62,9 @@
       "campaign": "welcome-to-the-sports-issue",
       "who": "riese",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 61,
-      "signups_first": 4,
-      "signups_last": 3
+      "clicks": 62,
+      "signups_first": 5,
+      "signups_last": 4
     },
     {
       "campaign": "issue03",
@@ -78,7 +78,7 @@
       "campaign": "autostraddle-print-magazine-issue-02-food",
       "who": "riese",
       "dest": "https://forthem.com/web-pixels@0a3c9e70wd8b01bb2p898e1257m7e92acc4/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1",
-      "clicks": 28,
+      "clicks": 29,
       "signups_first": 1,
       "signups_last": 1
     },
@@ -99,20 +99,20 @@
       "signups_last": 1
     },
     {
-      "campaign": "baseball-interview",
-      "who": "riese",
-      "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 9,
-      "signups_first": 0,
-      "signups_last": 0
-    },
-    {
       "campaign": "books-to-buy-for-gay-jocks-and-sports-fans",
       "who": "kayla",
       "dest": "https://forthem.com/web-pixels@59be8e47w556dc13fpc8f027a5m478ef996/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1/products/autostraddle-print-issue-02",
       "clicks": 8,
       "signups_first": 0,
       "signups_last": 1
+    },
+    {
+      "campaign": "baseball-interview",
+      "who": "riese",
+      "dest": "https://forthem.com/web-pixels@15451528w2c618d7fpfa16f52dm59493539/custom/web-pixel-260866214@3/sandbox/modern/checkouts/cn/hWNJjIE0eUNolw0wU4p0iofC/en-br/information",
+      "clicks": 8,
+      "signups_first": 0,
+      "signups_last": 0
     },
     {
       "campaign": null,
