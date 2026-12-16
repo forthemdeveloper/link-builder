@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-15T13:27:25Z",
+  "updated": "2026-12-16T13:27:28Z",
   "window_days": 90,
   "articles": [
     {
       "campaign": "issue03",
       "who": "motti",
       "dest": "https://zinemedia.forthem.com/",
-      "clicks": 3108,
+      "clicks": 3149,
       "signups_first": 5,
       "signups_last": 7
     },
@@ -14,7 +14,7 @@
       "campaign": "as-house-ads",
       "who": "em",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 1518,
+      "clicks": 1484,
       "signups_first": 1,
       "signups_last": 0
     },
@@ -30,9 +30,9 @@
       "campaign": "homepage",
       "who": "em",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 780,
-      "signups_first": 42,
-      "signups_last": 42
+      "clicks": 805,
+      "signups_first": 43,
+      "signups_last": 43
     },
     {
       "campaign": "widget",
@@ -46,7 +46,7 @@
       "campaign": "launch-post",
       "who": "riese",
       "dest": "https://magazine.forthem.com/issue-04/",
-      "clicks": 206,
+      "clicks": 213,
       "signups_first": 18,
       "signups_last": 19
     },
@@ -75,20 +75,20 @@
       "signups_last": 0
     },
     {
-      "campaign": "autostraddle-print-magazine-issue-02-food",
-      "who": "riese",
-      "dest": "https://forthem.com/web-pixels@0a3c9e70wd8b01bb2p898e1257m7e92acc4/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1",
-      "clicks": 31,
-      "signups_first": 1,
-      "signups_last": 1
-    },
-    {
       "campaign": "gift",
       "who": "emily",
       "dest": "https://giftmembership.forthem.com/",
-      "clicks": 15,
+      "clicks": 40,
       "signups_first": 0,
-      "signups_last": 0
+      "signups_last": 1
+    },
+    {
+      "campaign": "autostraddle-print-magazine-issue-02-food",
+      "who": "riese",
+      "dest": "https://forthem.com/web-pixels@c8540278we853e1abpb62b2c4amde256306/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1",
+      "clicks": 30,
+      "signups_first": 1,
+      "signups_last": 1
     },
     {
       "campaign": "ai-does-not-have-better-ideas-than-you",
@@ -110,7 +110,7 @@
       "campaign": "books-to-buy-for-gay-jocks-and-sports-fans",
       "who": "kayla",
       "dest": "https://forthem.com/web-pixels@59be8e47w556dc13fpc8f027a5m478ef996/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1/products/autostraddle-print-issue-02",
-      "clicks": 9,
+      "clicks": 10,
       "signups_first": 0,
       "signups_last": 1
     },
@@ -131,17 +131,17 @@
       "signups_last": 0
     },
     {
-      "campaign": null,
-      "who": "riese",
-      "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 4,
-      "signups_first": 0,
-      "signups_last": 0
-    },
-    {
       "campaign": "melissa-article",
       "who": "riese",
       "dest": "https://forthem.com/web-pixels@15451528w2c618d7fpfa16f52dm59493539/custom/web-pixel-260866214@3/sandbox/modern/checkouts/cn/hWNJnBgwZijwLlIxni9v5QeZ/en-gb/information",
+      "clicks": 5,
+      "signups_first": 1,
+      "signups_last": 1
+    },
+    {
+      "campaign": null,
+      "who": "riese",
+      "dest": "https://zinemedia.forthem.com/issue-03/",
       "clicks": 4,
       "signups_first": 0,
       "signups_last": 0
@@ -214,6 +214,14 @@
       "campaign": "megan-stalter-at-the-emmys",
       "who": "kayla",
       "dest": "https://forthem.com/web-pixels@0a3c9e70wd8b01bb2p898e1257m7e92acc4/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1/products/autostraddle-print-issue-02",
+      "clicks": 2,
+      "signups_first": 0,
+      "signups_last": 0
+    },
+    {
+      "campaign": "no-filter-lauren-chan-jojo-t-gibbs-behind-the-scenes-magazine-shoot",
+      "who": "kayla",
+      "dest": "https://forthem.com/web-pixels@1b817b58w23c01da5p32c70472mbc3c83dd/custom/web-pixel-260866214@3/sandbox/modern/collections/all/products/autostraddle-print-issue-04",
       "clicks": 2,
       "signups_first": 0,
       "signups_last": 0
