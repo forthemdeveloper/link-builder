@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-17T13:27:25Z",
+  "updated": "2026-12-18T13:27:31Z",
   "window_days": 90,
   "articles": [
     {
       "campaign": "issue03",
       "who": "motti",
       "dest": "https://zinemedia.forthem.com/",
-      "clicks": 3199,
+      "clicks": 3230,
       "signups_first": 5,
-      "signups_last": 7
+      "signups_last": 8
     },
     {
       "campaign": "as-house-ads",
       "who": "em",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 1460,
+      "clicks": 1425,
       "signups_first": 1,
       "signups_last": 0
     },
@@ -22,7 +22,7 @@
       "campaign": "mag-subscription-asmenu",
       "who": "em",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 1078,
+      "clicks": 1082,
       "signups_first": 28,
       "signups_last": 35
     },
@@ -30,15 +30,15 @@
       "campaign": "homepage",
       "who": "em",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 819,
-      "signups_first": 43,
-      "signups_last": 43
+      "clicks": 831,
+      "signups_first": 45,
+      "signups_last": 45
     },
     {
       "campaign": "widget",
       "who": "riese",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 345,
+      "clicks": 343,
       "signups_first": 18,
       "signups_last": 20
     },
@@ -46,9 +46,9 @@
       "campaign": "launch-post",
       "who": "riese",
       "dest": "https://magazine.forthem.com/issue-04/",
-      "clicks": 220,
-      "signups_first": 19,
-      "signups_last": 19
+      "clicks": 225,
+      "signups_first": 20,
+      "signups_last": 20
     },
     {
       "campaign": "quiz",
@@ -59,20 +59,20 @@
       "signups_last": 1
     },
     {
+      "campaign": "gift",
+      "who": "emily",
+      "dest": "https://giftmembership.forthem.com/",
+      "clicks": 73,
+      "signups_first": 0,
+      "signups_last": 1
+    },
+    {
       "campaign": "welcome-to-the-sports-issue",
       "who": "riese",
       "dest": "https://zinemedia.forthem.com/issue-03/",
       "clicks": 63,
       "signups_first": 5,
       "signups_last": 4
-    },
-    {
-      "campaign": "gift",
-      "who": "emily",
-      "dest": "https://giftmembership.forthem.com/",
-      "clicks": 54,
-      "signups_first": 0,
-      "signups_last": 1
     },
     {
       "campaign": "issue03",
@@ -86,7 +86,7 @@
       "campaign": "autostraddle-print-magazine-issue-02-food",
       "who": "riese",
       "dest": "https://forthem.com/web-pixels@c8540278we853e1abpb62b2c4amde256306/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1",
-      "clicks": 30,
+      "clicks": 32,
       "signups_first": 1,
       "signups_last": 1
     },
@@ -94,7 +94,7 @@
       "campaign": "ai-does-not-have-better-ideas-than-you",
       "who": "kayla",
       "dest": "https://forthem.com/web-pixels@997a76bdw6b2572e2pb4e93427m632f4b2a/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1/products/autostraddle-print-issue-02",
-      "clicks": 13,
+      "clicks": 14,
       "signups_first": 1,
       "signups_last": 0
     },
