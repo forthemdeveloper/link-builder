@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-19T13:27:36Z",
+  "updated": "2026-12-20T13:27:35Z",
   "window_days": 90,
   "articles": [
     {
       "campaign": "issue03",
       "who": "motti",
       "dest": "https://zinemedia.forthem.com/",
-      "clicks": 3270,
+      "clicks": 3314,
       "signups_first": 5,
       "signups_last": 8
     },
@@ -14,7 +14,7 @@
       "campaign": "as-house-ads",
       "who": "em",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 1375,
+      "clicks": 1338,
       "signups_first": 1,
       "signups_last": 0
     },
@@ -22,39 +22,39 @@
       "campaign": "mag-subscription-asmenu",
       "who": "em",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 1105,
-      "signups_first": 29,
-      "signups_last": 36
+      "clicks": 1118,
+      "signups_first": 31,
+      "signups_last": 39
     },
     {
       "campaign": "homepage",
       "who": "em",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 841,
-      "signups_first": 45,
-      "signups_last": 45
+      "clicks": 851,
+      "signups_first": 46,
+      "signups_last": 46
     },
     {
       "campaign": "widget",
       "who": "riese",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 348,
-      "signups_first": 19,
-      "signups_last": 22
+      "clicks": 339,
+      "signups_first": 18,
+      "signups_last": 21
     },
     {
       "campaign": "launch-post",
       "who": "riese",
       "dest": "https://magazine.forthem.com/issue-04/",
-      "clicks": 235,
-      "signups_first": 21,
-      "signups_last": 21
+      "clicks": 242,
+      "signups_first": 22,
+      "signups_last": 22
     },
     {
       "campaign": "gift",
       "who": "emily",
       "dest": "https://giftmembership.forthem.com/",
-      "clicks": 100,
+      "clicks": 120,
       "signups_first": 0,
       "signups_last": 1
     },
@@ -62,7 +62,7 @@
       "campaign": "quiz",
       "who": "riese",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 95,
+      "clicks": 96,
       "signups_first": 1,
       "signups_last": 1
     },
@@ -78,7 +78,7 @@
       "campaign": "issue03",
       "who": "emily",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 51,
+      "clicks": 52,
       "signups_first": 0,
       "signups_last": 0
     },
