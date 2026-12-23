@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-22T13:27:39Z",
+  "updated": "2026-12-23T13:27:40Z",
   "window_days": 90,
   "articles": [
     {
       "campaign": "issue03",
       "who": "motti",
       "dest": "https://zinemedia.forthem.com/",
-      "clicks": 3406,
-      "signups_first": 5,
-      "signups_last": 8
+      "clicks": 3446,
+      "signups_first": 6,
+      "signups_last": 9
     },
     {
       "campaign": "as-house-ads",
       "who": "em",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 1252,
+      "clicks": 1221,
       "signups_first": 1,
       "signups_last": 0
     },
@@ -22,31 +22,31 @@
       "campaign": "mag-subscription-asmenu",
       "who": "em",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 1115,
-      "signups_first": 30,
-      "signups_last": 39
+      "clicks": 1126,
+      "signups_first": 31,
+      "signups_last": 40
     },
     {
       "campaign": "homepage",
       "who": "em",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 883,
+      "clicks": 902,
       "signups_first": 47,
-      "signups_last": 47
+      "signups_last": 48
     },
     {
       "campaign": "widget",
       "who": "riese",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 341,
-      "signups_first": 18,
-      "signups_last": 21
+      "clicks": 343,
+      "signups_first": 17,
+      "signups_last": 20
     },
     {
       "campaign": "launch-post",
       "who": "riese",
       "dest": "https://magazine.forthem.com/issue-04/",
-      "clicks": 249,
+      "clicks": 250,
       "signups_first": 22,
       "signups_last": 22
     },
@@ -54,7 +54,7 @@
       "campaign": "gift",
       "who": "emily",
       "dest": "https://giftmembership.forthem.com/",
-      "clicks": 163,
+      "clicks": 177,
       "signups_first": 0,
       "signups_last": 1
     },
@@ -86,9 +86,9 @@
       "campaign": "autostraddle-print-magazine-issue-02-food",
       "who": "riese",
       "dest": "https://forthem.com/web-pixels@c8540278we853e1abpb62b2c4amde256306/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1",
-      "clicks": 35,
-      "signups_first": 3,
-      "signups_last": 3
+      "clicks": 36,
+      "signups_first": 4,
+      "signups_last": 4
     },
     {
       "campaign": "ai-does-not-have-better-ideas-than-you",
@@ -102,8 +102,8 @@
       "campaign": "books-to-buy-for-gay-jocks-and-sports-fans",
       "who": "kayla",
       "dest": "https://forthem.com/web-pixels@59be8e47w556dc13fpc8f027a5m478ef996/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1/products/autostraddle-print-issue-02",
-      "clicks": 11,
-      "signups_first": 0,
+      "clicks": 12,
+      "signups_first": 1,
       "signups_last": 1
     },
     {
