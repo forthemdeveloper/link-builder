@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-26T13:27:40Z",
+  "updated": "2026-12-27T13:27:39Z",
   "window_days": 90,
   "articles": [
     {
       "campaign": "issue03",
       "who": "motti",
       "dest": "https://zinemedia.forthem.com/",
-      "clicks": 3581,
+      "clicks": 3624,
       "signups_first": 7,
       "signups_last": 10
     },
@@ -14,15 +14,15 @@
       "campaign": "mag-subscription-asmenu",
       "who": "em",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 1133,
-      "signups_first": 31,
-      "signups_last": 41
+      "clicks": 1130,
+      "signups_first": 30,
+      "signups_last": 40
     },
     {
       "campaign": "as-house-ads",
       "who": "em",
       "dest": "https://zine-subscription.forthem.com/",
-      "clicks": 1087,
+      "clicks": 1025,
       "signups_first": 1,
       "signups_last": 0
     },
@@ -30,31 +30,31 @@
       "campaign": "homepage",
       "who": "em",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 931,
-      "signups_first": 50,
-      "signups_last": 51
+      "clicks": 939,
+      "signups_first": 52,
+      "signups_last": 52
     },
     {
       "campaign": "widget",
       "who": "riese",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 351,
-      "signups_first": 16,
+      "clicks": 349,
+      "signups_first": 15,
       "signups_last": 19
     },
     {
       "campaign": "launch-post",
       "who": "riese",
       "dest": "https://magazine.forthem.com/issue-04/",
-      "clicks": 272,
+      "clicks": 282,
       "signups_first": 23,
-      "signups_last": 23
+      "signups_last": 24
     },
     {
       "campaign": "gift",
       "who": "emily",
       "dest": "https://giftmembership.forthem.com/",
-      "clicks": 226,
+      "clicks": 239,
       "signups_first": 2,
       "signups_last": 1
     },
@@ -70,7 +70,7 @@
       "campaign": "welcome-to-the-sports-issue",
       "who": "riese",
       "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 63,
+      "clicks": 61,
       "signups_first": 5,
       "signups_last": 4
     },
@@ -85,7 +85,7 @@
     {
       "campaign": "autostraddle-print-magazine-issue-02-food",
       "who": "riese",
-      "dest": "https://forthem.com/web-pixels@c8540278we853e1abpb62b2c4amde256306/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1",
+      "dest": "https://forthem.com/web-pixels@5982071ew7ea472e3p69b68784m2150dfea/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1",
       "clicks": 37,
       "signups_first": 4,
       "signups_last": 4
@@ -139,10 +139,10 @@
       "signups_last": 1
     },
     {
-      "campaign": null,
-      "who": "riese",
-      "dest": "https://zinemedia.forthem.com/issue-03/",
-      "clicks": 4,
+      "campaign": "why-i-quit-rock-climbing",
+      "who": "kayla",
+      "dest": "https://forthem.com/web-pixels@c50d2325wfc30a9cap0b53a4c9m90cc2209/custom/web-pixel-260866214@3/sandbox/modern/collections/all/products/autostraddle-print-issue-03",
+      "clicks": 5,
       "signups_first": 0,
       "signups_last": 0
     },
@@ -155,10 +155,18 @@
       "signups_last": 0
     },
     {
-      "campaign": "why-i-quit-rock-climbing",
+      "campaign": "storme-and-diana",
       "who": "kayla",
-      "dest": "https://forthem.com/web-pixels@c50d2325wfc30a9cap0b53a4c9m90cc2209/custom/web-pixel-260866214@3/sandbox/modern/collections/all/products/autostraddle-print-issue-03",
+      "dest": "https://forthem.com/web-pixels@c50d2325wfc30a9cap0b53a4c9m90cc2209/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1/products/autostraddle-print-issue-04",
       "clicks": 4,
+      "signups_first": 0,
+      "signups_last": 0
+    },
+    {
+      "campaign": null,
+      "who": "riese",
+      "dest": "https://forthem.com/web-pixels@7ec887c8w14f9f074p854094e1m1370c602/custom/web-pixel-260866214@3/sandbox/modern/products/autostraddle-print-issue-03",
+      "clicks": 3,
       "signups_first": 0,
       "signups_last": 0
     },
@@ -222,14 +230,6 @@
       "campaign": "no-filter-lauren-chan-jojo-t-gibbs-behind-the-scenes-magazine-shoot",
       "who": "kayla",
       "dest": "https://forthem.com/web-pixels@1b817b58w23c01da5p32c70472mbc3c83dd/custom/web-pixel-260866214@3/sandbox/modern/collections/all/products/autostraddle-print-issue-04",
-      "clicks": 2,
-      "signups_first": 0,
-      "signups_last": 0
-    },
-    {
-      "campaign": "storme-and-diana",
-      "who": "kayla",
-      "dest": "https://forthem.com/web-pixels@c50d2325wfc30a9cap0b53a4c9m90cc2209/custom/web-pixel-260866214@3/sandbox/modern/collections/print-issues-1/products/autostraddle-print-issue-04",
       "clicks": 2,
       "signups_first": 0,
       "signups_last": 0
